@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Leo Lagardo | Senior Software Engineer</title>
+    <meta name="description" content="Leo Lagardo - Senior Software Engineer building Angular/Ionic PWAs, Python/Flask APIs and AWS infrastructure.">
+    <link rel="stylesheet" href="assets/styles/style.css?v=4">
+    <link href="https://fonts.googleapis.com/css2?family=VT323&amp;display=swap" rel="stylesheet" />
+    <script src="main.js?v=4"></script>
+</head>
+<body>
+
+    <!--------------------------------- LOADER --------------------------------->
+        <div id="loader-content">
+            <div>
+                <div class="loader-box">
+                    <div id="boot-sequence">
+                        <p>&gt; Booting up...</p>
+                        <p>&gt; Checking memory...</p>
+                        <p>&gt; 640K OK</p>
+                        <p>&gt; Loading system files...</p>
+                        <div class="progress-container">
+                            <div>
+                                <div id="progress-bar"></div>
+                            </div>
+                            <span id="progress-text">0%</span>
+                        </div>
+                        <p class="blink">&gt; _</p>
+                    </div>
+                    <div style="margin-top: 50px; text-align: center; font-size: 0.8rem;">
+                        <p>Copyright 1985-1995, System Software Inc.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    <!--------------------------------- LOADER END --------------------------------->
+
+
+    <!-- HOME -->
+    <div id="home">
+        <div class="folders"></div>
+        <div id="windows"></div>
+
+        <!-- Desktop right-click menu -->
+        <div id="context-menu" class="menu" hidden>
+            <button type="button" data-action="wallpaper">Change Wallpaper</button>
+            <button type="button" data-action="sound">Sounds: <span class="sound-state">On</span></button>
+            <hr>
+            <button type="button" data-action="close-all">Close All Windows</button>
+            <button type="button" data-action="refresh">Refresh</button>
+            <hr>
+            <button type="button" data-action="properties">Properties</button>
+        </div>
+    </div>
+
+    <!-- START MENU -->
+    <div id="start-menu" class="menu" hidden>
+        <div class="start-banner"><span>Leo<b>OS</b> 95</span></div>
+        <div class="start-items"></div>
+    </div>
+
+    <!-- TASKBAR -->
+    <div id="taskbar">
+        <button type="button" id="start-button"><span class="start-logo"></span>Start</button>
+        <div id="task-buttons"></div>
+        <div id="tray">
+            <button type="button" id="sound-toggle" aria-label="Toggle sound">&#128266;</button>
+            <span id="clock"></span>
+        </div>
+    </div>
+
+    <!-- SHUT DOWN SCREEN -->
+    <div id="shutdown-screen" hidden>
+        <p>It's now safe to turn off<br>your computer.</p>
+        <small>(click anywhere to restart)</small>
+    </div>
+
+</body>
+
+</html>
